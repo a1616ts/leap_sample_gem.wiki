@@ -1,0 +1,1 @@
+https://github.com/a1616ts/leap_sample_gem/blob/master/lib/leap_sample_gem/rock_paper_scissors.rb
