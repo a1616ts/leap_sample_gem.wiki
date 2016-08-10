@@ -1,1 +1,1 @@
-https://github.com/a1616ts/leap_sample_gem/blob/master/lib/leap_sample_gem/motion_gesture_sample.rb
+https://github.com/glejeune/ruby-leap-motion-ws/blob/master/samples/motion_gesture_sample.rb
